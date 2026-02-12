@@ -399,10 +399,10 @@ screen main_menu():
             ypos 88
             spacing 6
 
-            text "The Causality of the Coop":
+            text "有村鸡和马鸡的惨烈修罗场":
                 style "menu_logo_en"
 
-            text "有村鸡与马鸡的修罗因果":
+            text "The Causality of the Coop":
                 style "menu_logo_cn"
 
             text "[config.version]":
